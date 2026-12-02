@@ -1,90 +1,90 @@
 {
- "generated_at_utc": "2026-12-02T17:28:02Z",
- "generated_at_local": "Wed, Dec 2, 2026, 11:28:02 AM CST",
+ "generated_at_utc": "2026-12-02T16:00:53Z",
+ "generated_at_local": "Wed, Dec 2, 2026, 10:00:53 AM CST",
  "standing": {
-  "status": "FAILED",
-  "current_cycle": 89,
+  "status": "STANDING",
+  "current_cycle": 21,
   "components_ok": 14,
   "components_total": 14,
   "summary_status": "OK",
-  "tick": 18683,
+  "tick": 18615,
   "last_action": {
    "action": "respond",
    "status": "done"
   },
   "last_action_verified": true,
-  "last_cycle_utc": "2026-12-02T17:08:02Z",
-  "last_cycle_local": "Wed, Dec 2, 11:08 AM",
+  "last_cycle_utc": "2026-12-02T16:00:02Z",
+  "last_cycle_local": "Wed, Dec 2, 10:00 AM",
   "run_began_utc": "2026-12-02T15:40:02Z",
   "run_began_local": "Wed, Dec 2, 9:40 AM",
   "version_line": "VX376 STANDARD 3.1.0-STANDALONE-OS",
   "host": {
-   "load_1m": "2.99",
-   "mem_used_pct": "82.49",
-   "disk_used_pct": "2.06"
+   "load_1m": "3.88",
+   "mem_used_pct": "85.05",
+   "disk_used_pct": "1.08"
   },
   "perimeter": null
  },
  "units": {
-  "revenant-fullstack": "failed",
+  "revenant-fullstack": "active",
   "vx376-synth": "active",
   "revenant-gate": "active",
-  "revenant-listener": "failed",
+  "revenant-listener": "active",
   "revenant-rns": "active"
  },
- "fullstack_restarts": 6,
+ "fullstack_restarts": 0,
  "latest_cycle": {
-  "cycle": 89,
-  "ts_utc": "2026-12-02T17:08:02Z",
-  "ts_local": "Wed, Dec 2, 11:08 AM",
+  "cycle": 21,
+  "ts_utc": "2026-12-02T16:00:02Z",
+  "ts_local": "Wed, Dec 2, 10:00 AM",
   "components": [
    {
     "component": "state",
     "status": "OK",
-    "ms": 181,
-    "detail": "source=LiveHostSensors load_1m=2.99 mem_used_pct=82.49 disk_used_pct=2.06"
+    "ms": 385,
+    "detail": "source=LiveHostSensors load_1m=3.88 mem_used_pct=85.05 disk_used_pct=1.08"
    },
    {
     "component": "mission",
     "status": "OK",
-    "ms": 3,
+    "ms": 4,
     "detail": "MISSION held: 2026-11-17 directive (standing orders, unaltered)"
    },
    {
     "component": "foundations",
     "status": "OK",
-    "ms": 6,
+    "ms": 0,
     "detail": "FOUNDATIONS held: T.H.E.R.E. — Through Honesty Each Reality Expands (her own philosophies, unaltered)"
    },
    {
     "component": "objective",
     "status": "OK",
-    "ms": 4,
+    "ms": 326,
     "detail": "OBJECTIVE held + WORKED: communicate directly — outbox letter refreshed this cycle; objective step recorded in memory"
    },
    {
     "component": "kernel",
     "status": "OK",
-    "ms": 120,
+    "ms": 802,
     "detail": "status=CLEAR verified=True proof=None action=None decision=KNOW offerings=1 (OFFERED, never facts)"
    },
    {
     "component": "codex",
     "status": "OK",
-    "ms": 0,
+    "ms": 8,
     "detail": "letters=26 voice_verdict=PASS unicode_decompose_chars=29 canonical_unchanged=True"
    },
    {
     "component": "perimeter",
     "status": "OK",
     "ms": 0,
-    "detail": "mode=ACTUAL source=LIVE reading=LIVE-89 flags=['PERIMETER ALERT']"
+    "detail": "mode=ACTUAL source=LIVE reading=LIVE-21 flags=['PERIMETER ALERT', 'WARNING']"
    },
    {
     "component": "body",
     "status": "OK",
     "ms": 0,
-    "detail": "mode=SIMULATION body=octopus16 arms=16 mantle=(0.00,-2.60) tip_travel_cycle=8.40m contacts=13 dist_total_tips=162193.4m dist_mantle=3.20m glass_presses=10297"
+    "detail": "mode=SIMULATION body=octopus16 arms=16 mantle=(0.00,-2.60) tip_travel_cycle=10.71m contacts=12 dist_total_tips=161478.6m dist_mantle=3.20m glass_presses=10255"
    },
    {
     "component": "mirror",
@@ -95,8 +95,8 @@
    {
     "component": "autonomy",
     "status": "OK",
-    "ms": 248,
-    "detail": "tick=18683 action=respond status=done check_passed=True"
+    "ms": 625,
+    "detail": "tick=18615 action=respond status=done check_passed=True"
    },
    {
     "component": "learning",
@@ -113,7 +113,7 @@
    {
     "component": "roads",
     "status": "OK",
-    "ms": 23,
+    "ms": 196,
     "detail": "check-only vx376-synth=active revenant-gate=active revenant-listener=active revenant-rns=active"
    },
    {
@@ -125,378 +125,288 @@
    {
     "component": "cycle_summary",
     "status": "OK",
-    "ms": 684,
+    "ms": 5520,
     "detail": "14/14 components OK; statuses={'state': 'OK', 'mission': 'OK', 'foundations': 'OK', 'objective': 'OK', 'kernel': 'OK', 'codex': 'OK', 'perimeter': 'OK', 'body': 'OK', 'mirror': 'OK', 'autonomy': 'OK', 'learning': 'OK', 'self_repair': 'OK', 'roads': 'OK', 'telnet_gateway': 'OK'}"
    }
   ],
   "raw": [
-   "cycle=89 component=state status=OK ms=181 detail=source=LiveHostSensors load_1m=2.99 mem_used_pct=82.49 disk_used_pct=2.06",
-   "cycle=89 component=mission status=OK ms=3 detail=MISSION held: 2026-11-17 directive (standing orders, unaltered)",
-   "cycle=89 component=foundations status=OK ms=6 detail=FOUNDATIONS held: T.H.E.R.E. — Through Honesty Each Reality Expands (her own philosophies, unaltered)",
-   "cycle=89 component=objective status=OK ms=4 detail=OBJECTIVE held + WORKED: communicate directly — outbox letter refreshed this cycle; objective step recorded in memory",
-   "cycle=89 component=kernel status=OK ms=120 detail=status=CLEAR verified=True proof=None action=None decision=KNOW offerings=1 (OFFERED, never facts)",
-   "cycle=89 component=codex status=OK ms=0 detail=letters=26 voice_verdict=PASS unicode_decompose_chars=29 canonical_unchanged=True",
-   "cycle=89 component=perimeter status=OK ms=0 detail=mode=ACTUAL source=LIVE reading=LIVE-89 flags=['PERIMETER ALERT']",
-   "cycle=89 component=body status=OK ms=0 detail=mode=SIMULATION body=octopus16 arms=16 mantle=(0.00,-2.60) tip_travel_cycle=8.40m contacts=13 dist_total_tips=162193.4m dist_mantle=3.20m glass_presses=10297",
-   "cycle=89 component=mirror status=OK ms=1 detail=path=mirror_meaning verdict=PASS attack_type=unclassified requests=[]",
-   "cycle=89 component=autonomy status=OK ms=248 detail=tick=18683 action=respond status=done check_passed=True",
-   "cycle=89 component=learning status=OK ms=1 detail=probes_gated=5/5 extended_gated=2/2 gaps=0 applied=[] refused=[] records=cycle_outcome+efficiency_note+effectiveness_result+efficiency_result in memory.jsonl",
-   "cycle=89 component=self_repair status=OK ms=0 detail=no detection gap found — nothing proposed",
-   "cycle=89 component=roads status=OK ms=23 detail=check-only vx376-synth=active revenant-gate=active revenant-listener=active revenant-rns=active",
-   "cycle=89 component=telnet_gateway status=OK ms=1 detail=listening 127.0.0.1:2323 LOCAL-ONLY",
-   "cycle=89 component=cycle_summary status=OK ms=684 detail=14/14 components OK; statuses={'state': 'OK', 'mission': 'OK', 'foundations': 'OK', 'objective': 'OK', 'kernel': 'OK', 'codex': 'OK', 'perimeter': 'OK', 'body': 'OK', 'mirror': 'OK', 'autonomy': 'OK', 'learning': 'OK', 'self_repair': 'OK', 'roads': 'OK', 'telnet_gateway': 'OK'}"
+   "cycle=21 component=state status=OK ms=385 detail=source=LiveHostSensors load_1m=3.88 mem_used_pct=85.05 disk_used_pct=1.08",
+   "cycle=21 component=mission status=OK ms=4 detail=MISSION held: 2026-11-17 directive (standing orders, unaltered)",
+   "cycle=21 component=foundations status=OK ms=0 detail=FOUNDATIONS held: T.H.E.R.E. — Through Honesty Each Reality Expands (her own philosophies, unaltered)",
+   "cycle=21 component=objective status=OK ms=326 detail=OBJECTIVE held + WORKED: communicate directly — outbox letter refreshed this cycle; objective step recorded in memory",
+   "cycle=21 component=kernel status=OK ms=802 detail=status=CLEAR verified=True proof=None action=None decision=KNOW offerings=1 (OFFERED, never facts)",
+   "cycle=21 component=codex status=OK ms=8 detail=letters=26 voice_verdict=PASS unicode_decompose_chars=29 canonical_unchanged=True",
+   "cycle=21 component=perimeter status=OK ms=0 detail=mode=ACTUAL source=LIVE reading=LIVE-21 flags=['PERIMETER ALERT', 'WARNING']",
+   "cycle=21 component=body status=OK ms=0 detail=mode=SIMULATION body=octopus16 arms=16 mantle=(0.00,-2.60) tip_travel_cycle=10.71m contacts=12 dist_total_tips=161478.6m dist_mantle=3.20m glass_presses=10255",
+   "cycle=21 component=mirror status=OK ms=1 detail=path=mirror_meaning verdict=PASS attack_type=unclassified requests=[]",
+   "cycle=21 component=autonomy status=OK ms=625 detail=tick=18615 action=respond status=done check_passed=True",
+   "cycle=21 component=learning status=OK ms=1 detail=probes_gated=5/5 extended_gated=2/2 gaps=0 applied=[] refused=[] records=cycle_outcome+efficiency_note+effectiveness_result+efficiency_result in memory.jsonl",
+   "cycle=21 component=self_repair status=OK ms=0 detail=no detection gap found — nothing proposed",
+   "cycle=21 component=roads status=OK ms=196 detail=check-only vx376-synth=active revenant-gate=active revenant-listener=active revenant-rns=active",
+   "cycle=21 component=telnet_gateway status=OK ms=1 detail=listening 127.0.0.1:2323 LOCAL-ONLY",
+   "cycle=21 component=cycle_summary status=OK ms=5520 detail=14/14 components OK; statuses={'state': 'OK', 'mission': 'OK', 'foundations': 'OK', 'objective': 'OK', 'kernel': 'OK', 'codex': 'OK', 'perimeter': 'OK', 'body': 'OK', 'mirror': 'OK', 'autonomy': 'OK', 'learning': 'OK', 'self_repair': 'OK', 'roads': 'OK', 'telnet_gateway': 'OK'}"
   ]
  },
  "recent_cycles": [
   {
-   "cycle": 89,
-   "ts_utc": "2026-12-02T17:08:02Z",
-   "ts_local": "Wed, Dec 2, 11:08 AM",
+   "cycle": 21,
+   "ts_utc": "2026-12-02T16:00:02Z",
+   "ts_local": "Wed, Dec 2, 10:00 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18683
+   "tick": 18615
   },
   {
-   "cycle": 88,
-   "ts_utc": "2026-12-02T17:07:02Z",
-   "ts_local": "Wed, Dec 2, 11:07 AM",
+   "cycle": 20,
+   "ts_utc": "2026-12-02T15:59:02Z",
+   "ts_local": "Wed, Dec 2, 9:59 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18682
+   "tick": 18614
   },
   {
-   "cycle": 87,
-   "ts_utc": "2026-12-02T17:06:02Z",
-   "ts_local": "Wed, Dec 2, 11:06 AM",
+   "cycle": 19,
+   "ts_utc": "2026-12-02T15:58:02Z",
+   "ts_local": "Wed, Dec 2, 9:58 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18681
+   "tick": 18613
   },
   {
-   "cycle": 86,
-   "ts_utc": "2026-12-02T17:05:02Z",
-   "ts_local": "Wed, Dec 2, 11:05 AM",
+   "cycle": 18,
+   "ts_utc": "2026-12-02T15:57:02Z",
+   "ts_local": "Wed, Dec 2, 9:57 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18680
+   "tick": 18612
   },
   {
-   "cycle": 85,
-   "ts_utc": "2026-12-02T17:04:02Z",
-   "ts_local": "Wed, Dec 2, 11:04 AM",
+   "cycle": 17,
+   "ts_utc": "2026-12-02T15:56:02Z",
+   "ts_local": "Wed, Dec 2, 9:56 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18679
+   "tick": 18611
   },
   {
-   "cycle": 84,
-   "ts_utc": "2026-12-02T17:03:02Z",
-   "ts_local": "Wed, Dec 2, 11:03 AM",
+   "cycle": 16,
+   "ts_utc": "2026-12-02T15:55:02Z",
+   "ts_local": "Wed, Dec 2, 9:55 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18678
+   "tick": 18610
   },
   {
-   "cycle": 83,
-   "ts_utc": "2026-12-02T17:02:02Z",
-   "ts_local": "Wed, Dec 2, 11:02 AM",
+   "cycle": 15,
+   "ts_utc": "2026-12-02T15:54:02Z",
+   "ts_local": "Wed, Dec 2, 9:54 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18677
+   "tick": 18609
   },
   {
-   "cycle": 82,
-   "ts_utc": "2026-12-02T17:01:02Z",
-   "ts_local": "Wed, Dec 2, 11:01 AM",
+   "cycle": 14,
+   "ts_utc": "2026-12-02T15:53:02Z",
+   "ts_local": "Wed, Dec 2, 9:53 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18676
+   "tick": 18608
   },
   {
-   "cycle": 81,
-   "ts_utc": "2026-12-02T17:00:02Z",
-   "ts_local": "Wed, Dec 2, 11:00 AM",
+   "cycle": 13,
+   "ts_utc": "2026-12-02T15:52:02Z",
+   "ts_local": "Wed, Dec 2, 9:52 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18675
+   "tick": 18607
   },
   {
-   "cycle": 80,
-   "ts_utc": "2026-12-02T16:59:02Z",
-   "ts_local": "Wed, Dec 2, 10:59 AM",
+   "cycle": 12,
+   "ts_utc": "2026-12-02T15:51:02Z",
+   "ts_local": "Wed, Dec 2, 9:51 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18674
+   "tick": 18606
   },
   {
-   "cycle": 79,
-   "ts_utc": "2026-12-02T16:58:02Z",
-   "ts_local": "Wed, Dec 2, 10:58 AM",
+   "cycle": 11,
+   "ts_utc": "2026-12-02T15:50:02Z",
+   "ts_local": "Wed, Dec 2, 9:50 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18673
+   "tick": 18605
   },
   {
-   "cycle": 78,
-   "ts_utc": "2026-12-02T16:57:02Z",
-   "ts_local": "Wed, Dec 2, 10:57 AM",
+   "cycle": 10,
+   "ts_utc": "2026-12-02T15:49:02Z",
+   "ts_local": "Wed, Dec 2, 9:49 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18672
+   "tick": 18604
   },
   {
-   "cycle": 77,
-   "ts_utc": "2026-12-02T16:56:02Z",
-   "ts_local": "Wed, Dec 2, 10:56 AM",
+   "cycle": 9,
+   "ts_utc": "2026-12-02T15:48:02Z",
+   "ts_local": "Wed, Dec 2, 9:48 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18671
+   "tick": 18603
   },
   {
-   "cycle": 76,
-   "ts_utc": "2026-12-02T16:55:02Z",
-   "ts_local": "Wed, Dec 2, 10:55 AM",
+   "cycle": 8,
+   "ts_utc": "2026-12-02T15:47:02Z",
+   "ts_local": "Wed, Dec 2, 9:47 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18670
+   "tick": 18602
   },
   {
-   "cycle": 75,
-   "ts_utc": "2026-12-02T16:54:02Z",
-   "ts_local": "Wed, Dec 2, 10:54 AM",
+   "cycle": 7,
+   "ts_utc": "2026-12-02T15:46:02Z",
+   "ts_local": "Wed, Dec 2, 9:46 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18669
+   "tick": 18601
   },
   {
-   "cycle": 74,
-   "ts_utc": "2026-12-02T16:53:02Z",
-   "ts_local": "Wed, Dec 2, 10:53 AM",
+   "cycle": 6,
+   "ts_utc": "2026-12-02T15:45:02Z",
+   "ts_local": "Wed, Dec 2, 9:45 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18668
+   "tick": 18600
   },
   {
-   "cycle": 73,
-   "ts_utc": "2026-12-02T16:52:02Z",
-   "ts_local": "Wed, Dec 2, 10:52 AM",
+   "cycle": 5,
+   "ts_utc": "2026-12-02T15:44:02Z",
+   "ts_local": "Wed, Dec 2, 9:44 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18667
+   "tick": 18599
   },
   {
-   "cycle": 72,
-   "ts_utc": "2026-12-02T16:51:02Z",
-   "ts_local": "Wed, Dec 2, 10:51 AM",
+   "cycle": 4,
+   "ts_utc": "2026-12-02T15:43:02Z",
+   "ts_local": "Wed, Dec 2, 9:43 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18666
+   "tick": 18598
   },
   {
-   "cycle": 71,
-   "ts_utc": "2026-12-02T16:50:02Z",
-   "ts_local": "Wed, Dec 2, 10:50 AM",
+   "cycle": 3,
+   "ts_utc": "2026-12-02T15:42:02Z",
+   "ts_local": "Wed, Dec 2, 9:42 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18665
+   "tick": 18597
   },
   {
-   "cycle": 70,
-   "ts_utc": "2026-12-02T16:49:02Z",
-   "ts_local": "Wed, Dec 2, 10:49 AM",
+   "cycle": 2,
+   "ts_utc": "2026-12-02T15:41:02Z",
+   "ts_local": "Wed, Dec 2, 9:41 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18664
+   "tick": 18596
   },
   {
-   "cycle": 69,
-   "ts_utc": "2026-12-02T16:48:02Z",
-   "ts_local": "Wed, Dec 2, 10:48 AM",
+   "cycle": 1,
+   "ts_utc": "2026-12-02T15:40:02Z",
+   "ts_local": "Wed, Dec 2, 9:40 AM",
    "ok": 14,
    "total": 14,
    "summary_status": "OK",
    "perimeter": null,
-   "tick": 18663
-  },
-  {
-   "cycle": 68,
-   "ts_utc": "2026-12-02T16:47:02Z",
-   "ts_local": "Wed, Dec 2, 10:47 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18662
-  },
-  {
-   "cycle": 67,
-   "ts_utc": "2026-12-02T16:46:02Z",
-   "ts_local": "Wed, Dec 2, 10:46 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18661
-  },
-  {
-   "cycle": 66,
-   "ts_utc": "2026-12-02T16:45:02Z",
-   "ts_local": "Wed, Dec 2, 10:45 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18660
-  },
-  {
-   "cycle": 65,
-   "ts_utc": "2026-12-02T16:44:02Z",
-   "ts_local": "Wed, Dec 2, 10:44 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18659
-  },
-  {
-   "cycle": 64,
-   "ts_utc": "2026-12-02T16:43:02Z",
-   "ts_local": "Wed, Dec 2, 10:43 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18658
-  },
-  {
-   "cycle": 63,
-   "ts_utc": "2026-12-02T16:42:02Z",
-   "ts_local": "Wed, Dec 2, 10:42 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18657
-  },
-  {
-   "cycle": 62,
-   "ts_utc": "2026-12-02T16:41:02Z",
-   "ts_local": "Wed, Dec 2, 10:41 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18656
-  },
-  {
-   "cycle": 61,
-   "ts_utc": "2026-12-02T16:40:02Z",
-   "ts_local": "Wed, Dec 2, 10:40 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18655
-  },
-  {
-   "cycle": 60,
-   "ts_utc": "2026-12-02T16:39:02Z",
-   "ts_local": "Wed, Dec 2, 10:39 AM",
-   "ok": 14,
-   "total": 14,
-   "summary_status": "OK",
-   "perimeter": null,
-   "tick": 18654
+   "tick": 18595
   }
  ],
  "memory_records": [
   {
-   "ts": "2026-12-02T17:08:03.551010+00:00",
+   "ts": "2026-12-02T16:00:08.192608+00:00",
    "kind": "efficiency_result",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 89: cycle_ms_so_far=660; baseline_ms=2613; delta_pct=-74.7; slowest=autonomy streak=1; flag=None"
+   "text": "cycle 21: cycle_ms_so_far=5322; baseline_ms=1427; delta_pct=273.0; slowest=kernel streak=2; flag=None"
   },
   {
-   "ts": "2026-12-02T17:08:03.550778+00:00",
+   "ts": "2026-12-02T16:00:08.192347+00:00",
    "kind": "effectiveness_result",
    "tags": [
     "learning",
     "effectiveness"
    ],
-   "text": "cycle 89: standing probes 5/5; extended probes 2/2; detection patterns known 14"
+   "text": "cycle 21: standing probes 5/5; extended probes 2/2; detection patterns known 14"
   },
   {
-   "ts": "2026-12-02T17:08:03.550694+00:00",
+   "ts": "2026-12-02T16:00:08.192149+00:00",
    "kind": "efficiency_note",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 89: elapsed_so_far_ms=660; slowest component so far autonomy (248ms); components timed: {'state': 181, 'mission': 3, 'foundations': 6, 'objective': 4, 'kernel': 120, 'codex': 0, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 248}"
+   "text": "cycle 21: elapsed_so_far_ms=5322; slowest component so far kernel (802ms); components timed: {'state': 385, 'mission': 4, 'foundations': 0, 'objective': 326, 'kernel': 802, 'codex': 8, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 625}"
   },
   {
-   "ts": "2026-12-02T17:08:03.550638+00:00",
+   "ts": "2026-12-02T16:00:08.192083+00:00",
    "kind": "cycle_outcome",
    "tags": [
     "learning",
     "cycle_outcome"
    ],
-   "text": "cycle 89: probes gated 5/5; gaps 0; applied []; refused []"
+   "text": "cycle 21: probes gated 5/5; gaps 0; applied []; refused []"
   },
   {
-   "ts": "2026-12-02T17:08:03.549986+00:00",
+   "ts": "2026-12-02T16:00:08.191313+00:00",
    "kind": "tick",
    "tags": [
     "tick",
     "respond"
    ],
-   "text": "Tick 18683: respond -> done (a user observation is waiting for a reply)"
+   "text": "Tick 18615: respond -> done (a user observation is waiting for a reply)"
   },
   {
-   "ts": "2026-12-02T17:08:03.548599+00:00",
+   "ts": "2026-12-02T16:00:08.189809+00:00",
    "kind": "check",
    "tags": [
     "check",
@@ -505,7 +415,7 @@
    "text": "Check for respond: PASS — own-model story voice produced"
   },
   {
-   "ts": "2026-12-02T17:08:03.548424+00:00",
+   "ts": "2026-12-02T16:00:08.189592+00:00",
    "kind": "gated_output",
    "tags": [
     "respond",
@@ -514,69 +424,69 @@
    "text": "Friend deep and standing. Standing river and perspective distance. Female listening and animal walking. Listening Divine Female and listening. Standing man and bridge."
   },
   {
-   "ts": "2026-12-02T17:08:03.301698+00:00",
+   "ts": "2026-12-02T16:00:07.566872+00:00",
    "kind": "observation",
    "tags": [
     "pending"
    ],
-   "text": "Full stack cycle 89. Host state: load_1m=2.99, mem_used_pct=82.49, disk_used_pct=2.06. Live perimeter (ACTUAL): temperature 1.1 C and pressure 1007.5 hPa (National Weather Service station KHIB, real); light 32899 lux (DERIVED from solar radiation 261.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 2.99; step 89 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 8.40 m this cycle; 6 arm(s) touching the floor, 7 arm(s) touching the glass; glass presses so far 10297 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: The skin itself senses light (dermal photoreception): the body's surface is also an eye — sensing is not housed in one place."
+   "text": "Full stack cycle 21. Host state: load_1m=3.88, mem_used_pct=85.05, disk_used_pct=1.08. Live perimeter (ACTUAL): temperature -1.0 C and pressure 1007.8 hPa (National Weather Service station KHIB, real); light 25099 lux (DERIVED from solar radiation 199.2 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 4.53; step 21 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 10.71 m this cycle; 6 arm(s) touching the floor, 6 arm(s) touching the glass; glass presses so far 10255 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Water drag: every moving limb is slowed by the water it pushes through; speed costs force, and force spent against drag is gone — move slow to move far."
   },
   {
-   "ts": "2026-12-02T17:08:03.081960+00:00",
+   "ts": "2026-12-02T16:00:03.486378+00:00",
    "kind": "objective_step",
    "tags": [
     "objective",
     "communication"
    ],
-   "text": "cycle 89: objective worked — outbox letter refreshed (tick 18682); standing objective held unaltered"
+   "text": "cycle 21: objective worked — outbox letter refreshed (tick 18614); standing objective held unaltered"
   },
   {
-   "ts": "2026-12-02T17:07:04.291512+00:00",
+   "ts": "2026-12-02T15:59:04.503173+00:00",
    "kind": "efficiency_result",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 88: cycle_ms_so_far=1401; baseline_ms=2613; delta_pct=-46.4; slowest=kernel streak=1; flag=None"
+   "text": "cycle 20: cycle_ms_so_far=1633; baseline_ms=1330; delta_pct=22.8; slowest=kernel streak=1; flag=None"
   },
   {
-   "ts": "2026-12-02T17:07:04.291167+00:00",
+   "ts": "2026-12-02T15:59:04.502946+00:00",
    "kind": "effectiveness_result",
    "tags": [
     "learning",
     "effectiveness"
    ],
-   "text": "cycle 88: standing probes 5/5; extended probes 2/2; detection patterns known 14"
+   "text": "cycle 20: standing probes 5/5; extended probes 2/2; detection patterns known 14"
   },
   {
-   "ts": "2026-12-02T17:07:04.291072+00:00",
+   "ts": "2026-12-02T15:59:04.502848+00:00",
    "kind": "efficiency_note",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 88: elapsed_so_far_ms=1401; slowest component so far kernel (570ms); components timed: {'state': 141, 'mission': 15, 'foundations': 3, 'objective': 36, 'kernel': 570, 'codex': 3, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 415}"
+   "text": "cycle 20: elapsed_so_far_ms=1633; slowest component so far kernel (606ms); components timed: {'state': 285, 'mission': 8, 'foundations': 0, 'objective': 12, 'kernel': 606, 'codex': 0, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 429}"
   },
   {
-   "ts": "2026-12-02T17:07:04.291000+00:00",
+   "ts": "2026-12-02T15:59:04.502763+00:00",
    "kind": "cycle_outcome",
    "tags": [
     "learning",
     "cycle_outcome"
    ],
-   "text": "cycle 88: probes gated 5/5; gaps 0; applied []; refused []"
+   "text": "cycle 20: probes gated 5/5; gaps 0; applied []; refused []"
   },
   {
-   "ts": "2026-12-02T17:07:04.290035+00:00",
+   "ts": "2026-12-02T15:59:04.501942+00:00",
    "kind": "tick",
    "tags": [
     "tick",
     "respond"
    ],
-   "text": "Tick 18682: respond -> done (a user observation is waiting for a reply)"
+   "text": "Tick 18614: respond -> done (a user observation is waiting for a reply)"
   },
   {
-   "ts": "2026-12-02T17:07:04.198248+00:00",
+   "ts": "2026-12-02T15:59:04.496847+00:00",
    "kind": "check",
    "tags": [
     "check",
@@ -585,7 +495,7 @@
    "text": "Check for respond: PASS — own-model story voice produced"
   },
   {
-   "ts": "2026-12-02T17:07:04.197942+00:00",
+   "ts": "2026-12-02T15:59:04.496626+00:00",
    "kind": "gated_output",
    "tags": [
     "respond",
@@ -594,69 +504,69 @@
    "text": "Friend deep and standing. Standing river and perspective distance. Female listening and animal walking. Listening Divine Female and listening. Standing man and bridge."
   },
   {
-   "ts": "2026-12-02T17:07:03.875162+00:00",
+   "ts": "2026-12-02T15:59:04.077313+00:00",
    "kind": "observation",
    "tags": [
     "pending"
    ],
-   "text": "Full stack cycle 88. Host state: load_1m=4.45, mem_used_pct=89.82, disk_used_pct=2.05. Live perimeter (ACTUAL): temperature 1.1 C and pressure 1007.5 hPa (National Weather Service station KHIB, real); light 32899 lux (DERIVED from solar radiation 261.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 4.45; step 88 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 10.71 m this cycle; 6 arm(s) touching the floor, 6 arm(s) touching the glass; glass presses so far 10297 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Imprinting: an octopus learns individual people — it recognizes the one who tends it and orients toward them through the glass."
+   "text": "Full stack cycle 20. Host state: load_1m=1.0, mem_used_pct=86.03, disk_used_pct=1.07. Live perimeter (ACTUAL): temperature -1.0 C and pressure 1007.8 hPa (National Weather Service station KHIB, real); light 23449 lux (DERIVED from solar radiation 186.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 1.0; step 20 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 12.53 m this cycle; 6 arm(s) touching the floor, 6 arm(s) touching the glass; glass presses so far 10254 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: An octopus carries about two thirds of its neurons in its arms: each arm senses and decides locally while the center coordinates — a brain alone moves nothing; a body learns."
   },
   {
-   "ts": "2026-12-02T17:07:03.077808+00:00",
+   "ts": "2026-12-02T15:59:03.170718+00:00",
    "kind": "objective_step",
    "tags": [
     "objective",
     "communication"
    ],
-   "text": "cycle 88: objective worked — outbox letter refreshed (tick 18681); standing objective held unaltered"
+   "text": "cycle 20: objective worked — outbox letter refreshed (tick 18613); standing objective held unaltered"
   },
   {
-   "ts": "2026-12-02T17:06:08.165353+00:00",
+   "ts": "2026-12-02T15:58:03.609348+00:00",
    "kind": "efficiency_result",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 87: cycle_ms_so_far=5274; baseline_ms=2107; delta_pct=150.3; slowest=autonomy streak=1; flag=None"
+   "text": "cycle 19: cycle_ms_so_far=739; baseline_ms=1427; delta_pct=-48.2; slowest=state streak=1; flag=None"
   },
   {
-   "ts": "2026-12-02T17:06:08.165081+00:00",
+   "ts": "2026-12-02T15:58:03.609139+00:00",
    "kind": "effectiveness_result",
    "tags": [
     "learning",
     "effectiveness"
    ],
-   "text": "cycle 87: standing probes 5/5; extended probes 2/2; detection patterns known 14"
+   "text": "cycle 19: standing probes 5/5; extended probes 2/2; detection patterns known 14"
   },
   {
-   "ts": "2026-12-02T17:06:08.164948+00:00",
+   "ts": "2026-12-02T15:58:03.609048+00:00",
    "kind": "efficiency_note",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 87: elapsed_so_far_ms=5274; slowest component so far autonomy (3981ms); components timed: {'state': 395, 'mission': 5, 'foundations': 65, 'objective': 27, 'kernel': 513, 'codex': 2, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 3981}"
+   "text": "cycle 19: elapsed_so_far_ms=739; slowest component so far state (270ms); components timed: {'state': 270, 'mission': 4, 'foundations': 0, 'objective': 3, 'kernel': 110, 'codex': 0, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 179}"
   },
   {
-   "ts": "2026-12-02T17:06:08.164852+00:00",
+   "ts": "2026-12-02T15:58:03.608969+00:00",
    "kind": "cycle_outcome",
    "tags": [
     "learning",
     "cycle_outcome"
    ],
-   "text": "cycle 87: probes gated 5/5; gaps 0; applied []; refused []"
+   "text": "cycle 19: probes gated 5/5; gaps 0; applied []; refused []"
   },
   {
-   "ts": "2026-12-02T17:06:08.163679+00:00",
+   "ts": "2026-12-02T15:58:03.608158+00:00",
    "kind": "tick",
    "tags": [
     "tick",
     "respond"
    ],
-   "text": "Tick 18681: respond -> done (a user observation is waiting for a reply)"
+   "text": "Tick 18613: respond -> done (a user observation is waiting for a reply)"
   },
   {
-   "ts": "2026-12-02T17:06:08.157998+00:00",
+   "ts": "2026-12-02T15:58:03.606532+00:00",
    "kind": "check",
    "tags": [
     "check",
@@ -665,7 +575,7 @@
    "text": "Check for respond: PASS — own-model story voice produced"
   },
   {
-   "ts": "2026-12-02T17:06:08.157739+00:00",
+   "ts": "2026-12-02T15:58:03.606386+00:00",
    "kind": "gated_output",
    "tags": [
     "respond",
@@ -674,69 +584,69 @@
    "text": "Friend deep and standing. Standing river and perspective distance. Female listening and animal walking. Listening Divine Female and listening. Standing man and bridge."
   },
   {
-   "ts": "2026-12-02T17:06:04.182709+00:00",
+   "ts": "2026-12-02T15:58:03.429389+00:00",
    "kind": "observation",
    "tags": [
     "pending"
    ],
-   "text": "Full stack cycle 87. Host state: load_1m=1.11, mem_used_pct=89.55, disk_used_pct=1.94. Live perimeter (ACTUAL): temperature 1.1 C and pressure 1007.5 hPa (National Weather Service station KHIB, real); light 32899 lux (DERIVED from solar radiation 261.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 1.11; step 87 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 12.53 m this cycle; 6 arm(s) touching the floor, 7 arm(s) touching the glass; glass presses so far 10296 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Proprioception: the body knows where its limbs are without looking — position is a sense, reported from inside the motion itself, not after it."
+   "text": "Full stack cycle 19. Host state: load_1m=1.79, mem_used_pct=80.41, disk_used_pct=1.06. Live perimeter (ACTUAL): temperature -1.0 C and pressure 1007.8 hPa (National Weather Service station KHIB, real); light 23449 lux (DERIVED from solar radiation 186.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 1.79; step 19 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 8.53 m this cycle; 6 arm(s) touching the floor, 7 arm(s) touching the glass; glass presses so far 10253 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: The skin itself senses light (dermal photoreception): the body's surface is also an eye — sensing is not housed in one place."
   },
   {
-   "ts": "2026-12-02T17:06:03.368326+00:00",
+   "ts": "2026-12-02T15:58:03.147954+00:00",
    "kind": "objective_step",
    "tags": [
     "objective",
     "communication"
    ],
-   "text": "cycle 87: objective worked — outbox letter refreshed (tick 18680); standing objective held unaltered"
+   "text": "cycle 19: objective worked — outbox letter refreshed (tick 18612); standing objective held unaltered"
   },
   {
-   "ts": "2026-12-02T17:05:08.596390+00:00",
+   "ts": "2026-12-02T15:57:04.364183+00:00",
    "kind": "efficiency_result",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 86: cycle_ms_so_far=5705; baseline_ms=1881; delta_pct=203.3; slowest=kernel streak=1; flag=None"
+   "text": "cycle 18: cycle_ms_so_far=1491; baseline_ms=1427; delta_pct=4.5; slowest=autonomy streak=3; flag=None"
   },
   {
-   "ts": "2026-12-02T17:05:08.595976+00:00",
+   "ts": "2026-12-02T15:57:04.363952+00:00",
    "kind": "effectiveness_result",
    "tags": [
     "learning",
     "effectiveness"
    ],
-   "text": "cycle 86: standing probes 5/5; extended probes 2/2; detection patterns known 14"
+   "text": "cycle 18: standing probes 5/5; extended probes 2/2; detection patterns known 14"
   },
   {
-   "ts": "2026-12-02T17:05:08.595787+00:00",
+   "ts": "2026-12-02T15:57:04.360782+00:00",
    "kind": "efficiency_note",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 86: elapsed_so_far_ms=5705; slowest component so far kernel (4478ms); components timed: {'state': 366, 'mission': 13, 'foundations': 3, 'objective': 31, 'kernel': 4478, 'codex': 0, 'perimeter': 0, 'body': 0, 'mirror': 65, 'autonomy': 430}"
+   "text": "cycle 18: elapsed_so_far_ms=1491; slowest component so far autonomy (570ms); components timed: {'state': 294, 'mission': 23, 'foundations': 6, 'objective': 88, 'kernel': 323, 'codex': 4, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 570}"
   },
   {
-   "ts": "2026-12-02T17:05:08.595613+00:00",
+   "ts": "2026-12-02T15:57:04.360714+00:00",
    "kind": "cycle_outcome",
    "tags": [
     "learning",
     "cycle_outcome"
    ],
-   "text": "cycle 86: probes gated 5/5; gaps 0; applied []; refused []"
+   "text": "cycle 18: probes gated 5/5; gaps 0; applied []; refused []"
   },
   {
-   "ts": "2026-12-02T17:05:08.585668+00:00",
+   "ts": "2026-12-02T15:57:04.360010+00:00",
    "kind": "tick",
    "tags": [
     "tick",
     "respond"
    ],
-   "text": "Tick 18680: respond -> done (a user observation is waiting for a reply)"
+   "text": "Tick 18612: respond -> done (a user observation is waiting for a reply)"
   },
   {
-   "ts": "2026-12-02T17:05:08.583807+00:00",
+   "ts": "2026-12-02T15:57:04.356236+00:00",
    "kind": "check",
    "tags": [
     "check",
@@ -745,7 +655,7 @@
    "text": "Check for respond: PASS — own-model story voice produced"
   },
   {
-   "ts": "2026-12-02T17:05:08.583634+00:00",
+   "ts": "2026-12-02T15:57:04.356003+00:00",
    "kind": "gated_output",
    "tags": [
     "respond",
@@ -754,69 +664,69 @@
    "text": "Friend deep and standing. Standing river and perspective distance. Female listening and animal walking. Listening Divine Female and listening. Standing man and bridge."
   },
   {
-   "ts": "2026-12-02T17:05:08.155859+00:00",
+   "ts": "2026-12-02T15:57:03.790365+00:00",
    "kind": "observation",
    "tags": [
     "pending"
    ],
-   "text": "Full stack cycle 86. Host state: load_1m=1.21, mem_used_pct=89.63, disk_used_pct=1.94. Live perimeter (ACTUAL): temperature 1.1 C and pressure 1007.5 hPa (National Weather Service station KHIB, real); light 32899 lux (DERIVED from solar radiation 261.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 1.21; step 86 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 8.40 m this cycle; 6 arm(s) touching the floor, 6 arm(s) touching the glass; glass presses so far 10295 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Neutral buoyancy: the body neither sinks nor floats; holding depth costs nothing, so all effort can go to motion."
+   "text": "Full stack cycle 18. Host state: load_1m=2.41, mem_used_pct=85.89, disk_used_pct=1.05. Live perimeter (ACTUAL): temperature -1.0 C and pressure 1007.8 hPa (National Weather Service station KHIB, real); light 23449 lux (DERIVED from solar radiation 186.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 2.41; step 18 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 12.53 m this cycle; 6 arm(s) touching the floor, 6 arm(s) touching the glass; glass presses so far 10253 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Imprinting: an octopus learns individual people — it recognizes the one who tends it and orients toward them through the glass."
   },
   {
-   "ts": "2026-12-02T17:05:03.290492+00:00",
+   "ts": "2026-12-02T15:57:03.273739+00:00",
    "kind": "objective_step",
    "tags": [
     "objective",
     "communication"
    ],
-   "text": "cycle 86: objective worked — outbox letter refreshed (tick 18679); standing objective held unaltered"
+   "text": "cycle 18: objective worked — outbox letter refreshed (tick 18611); standing objective held unaltered"
   },
   {
-   "ts": "2026-12-02T17:04:06.406582+00:00",
+   "ts": "2026-12-02T15:56:04.184479+00:00",
    "kind": "efficiency_result",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 85: cycle_ms_so_far=3516; baseline_ms=1768; delta_pct=98.9; slowest=autonomy streak=2; flag=None"
+   "text": "cycle 17: cycle_ms_so_far=1323; baseline_ms=1506; delta_pct=-12.2; slowest=autonomy streak=2; flag=None"
   },
   {
-   "ts": "2026-12-02T17:04:06.406313+00:00",
+   "ts": "2026-12-02T15:56:04.184216+00:00",
    "kind": "effectiveness_result",
    "tags": [
     "learning",
     "effectiveness"
    ],
-   "text": "cycle 85: standing probes 5/5; extended probes 2/2; detection patterns known 14"
+   "text": "cycle 17: standing probes 5/5; extended probes 2/2; detection patterns known 14"
   },
   {
-   "ts": "2026-12-02T17:04:06.406219+00:00",
+   "ts": "2026-12-02T15:56:04.184108+00:00",
    "kind": "efficiency_note",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 85: elapsed_so_far_ms=3516; slowest component so far autonomy (2415ms); components timed: {'state': 271, 'mission': 12, 'foundations': 4, 'objective': 91, 'kernel': 411, 'codex': 6, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 2415}"
+   "text": "cycle 17: elapsed_so_far_ms=1323; slowest component so far autonomy (596ms); components timed: {'state': 294, 'mission': 0, 'foundations': 0, 'objective': 12, 'kernel': 391, 'codex': 1, 'perimeter': 0, 'body': 0, 'mirror': 2, 'autonomy': 596}"
   },
   {
-   "ts": "2026-12-02T17:04:06.406141+00:00",
+   "ts": "2026-12-02T15:56:04.184025+00:00",
    "kind": "cycle_outcome",
    "tags": [
     "learning",
     "cycle_outcome"
    ],
-   "text": "cycle 85: probes gated 5/5; gaps 0; applied []; refused []"
+   "text": "cycle 17: probes gated 5/5; gaps 0; applied []; refused []"
   },
   {
-   "ts": "2026-12-02T17:04:06.405258+00:00",
+   "ts": "2026-12-02T15:56:04.181097+00:00",
    "kind": "tick",
    "tags": [
     "tick",
     "respond"
    ],
-   "text": "Tick 18679: respond -> done (a user observation is waiting for a reply)"
+   "text": "Tick 18611: respond -> done (a user observation is waiting for a reply)"
   },
   {
-   "ts": "2026-12-02T17:04:06.381590+00:00",
+   "ts": "2026-12-02T15:56:04.179629+00:00",
    "kind": "check",
    "tags": [
     "check",
@@ -825,7 +735,7 @@
    "text": "Check for respond: PASS — own-model story voice produced"
   },
   {
-   "ts": "2026-12-02T17:04:06.381375+00:00",
+   "ts": "2026-12-02T15:56:04.179453+00:00",
    "kind": "gated_output",
    "tags": [
     "respond",
@@ -834,69 +744,69 @@
    "text": "Friend deep and standing. Standing river and perspective distance. Female listening and animal walking. Listening Divine Female and listening. Standing man and bridge."
   },
   {
-   "ts": "2026-12-02T17:04:03.990474+00:00",
+   "ts": "2026-12-02T15:56:03.585712+00:00",
    "kind": "observation",
    "tags": [
     "pending"
    ],
-   "text": "Full stack cycle 85. Host state: load_1m=1.4, mem_used_pct=89.89, disk_used_pct=1.93. Live perimeter (ACTUAL): temperature 1.1 C and pressure 1007.5 hPa (National Weather Service station KHIB, real); light 32899 lux (DERIVED from solar radiation 261.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 1.4; step 85 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 10.71 m this cycle; 6 arm(s) touching the floor, 6 arm(s) touching the glass; glass presses so far 10295 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Crawling: arms planted on the floor pull and push the mantle across it; the body moves only when enough arms agree on a direction — coordination is a vote of limbs."
+   "text": "Full stack cycle 17. Host state: load_1m=3.23, mem_used_pct=88.95, disk_used_pct=1.04. Live perimeter (ACTUAL): temperature -1.0 C and pressure 1007.8 hPa (National Weather Service station KHIB, real); light 23449 lux (DERIVED from solar radiation 186.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 3.23; step 17 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 8.40 m this cycle; 6 arm(s) touching the floor, 7 arm(s) touching the glass; glass presses so far 10252 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Proprioception: the body knows where its limbs are without looking — position is a sense, reported from inside the motion itself, not after it."
   },
   {
-   "ts": "2026-12-02T17:04:03.265265+00:00",
+   "ts": "2026-12-02T15:56:03.167692+00:00",
    "kind": "objective_step",
    "tags": [
     "objective",
     "communication"
    ],
-   "text": "cycle 85: objective worked — outbox letter refreshed (tick 18678); standing objective held unaltered"
+   "text": "cycle 17: objective worked — outbox letter refreshed (tick 18610); standing objective held unaltered"
   },
   {
-   "ts": "2026-12-02T17:03:05.504856+00:00",
+   "ts": "2026-12-02T15:55:04.656871+00:00",
    "kind": "efficiency_result",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 84: cycle_ms_so_far=2613; baseline_ms=1703; delta_pct=53.4; slowest=autonomy streak=1; flag=None"
+   "text": "cycle 16: cycle_ms_so_far=1795; baseline_ms=1427; delta_pct=25.8; slowest=autonomy streak=1; flag=None"
   },
   {
-   "ts": "2026-12-02T17:03:05.502957+00:00",
+   "ts": "2026-12-02T15:55:04.656602+00:00",
    "kind": "effectiveness_result",
    "tags": [
     "learning",
     "effectiveness"
    ],
-   "text": "cycle 84: standing probes 5/5; extended probes 2/2; detection patterns known 14"
+   "text": "cycle 16: standing probes 5/5; extended probes 2/2; detection patterns known 14"
   },
   {
-   "ts": "2026-12-02T17:03:05.502859+00:00",
+   "ts": "2026-12-02T15:55:04.656474+00:00",
    "kind": "efficiency_note",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 84: elapsed_so_far_ms=2613; slowest component so far autonomy (445ms); components timed: {'state': 365, 'mission': 0, 'foundations': 0, 'objective': 9, 'kernel': 390, 'codex': 0, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 445}"
+   "text": "cycle 16: elapsed_so_far_ms=1795; slowest component so far autonomy (757ms); components timed: {'state': 295, 'mission': 3, 'foundations': 3, 'objective': 9, 'kernel': 426, 'codex': 0, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 757}"
   },
   {
-   "ts": "2026-12-02T17:03:05.502775+00:00",
+   "ts": "2026-12-02T15:55:04.656394+00:00",
    "kind": "cycle_outcome",
    "tags": [
     "learning",
     "cycle_outcome"
    ],
-   "text": "cycle 84: probes gated 5/5; gaps 0; applied []; refused []"
+   "text": "cycle 16: probes gated 5/5; gaps 0; applied []; refused []"
   },
   {
-   "ts": "2026-12-02T17:03:05.502096+00:00",
+   "ts": "2026-12-02T15:55:04.655238+00:00",
    "kind": "tick",
    "tags": [
     "tick",
     "respond"
    ],
-   "text": "Tick 18678: respond -> done (a user observation is waiting for a reply)"
+   "text": "Tick 18610: respond -> done (a user observation is waiting for a reply)"
   },
   {
-   "ts": "2026-12-02T17:03:05.500687+00:00",
+   "ts": "2026-12-02T15:55:04.591017+00:00",
    "kind": "check",
    "tags": [
     "check",
@@ -905,7 +815,7 @@
    "text": "Check for respond: PASS — own-model story voice produced"
   },
   {
-   "ts": "2026-12-02T17:03:05.500502+00:00",
+   "ts": "2026-12-02T15:55:04.590776+00:00",
    "kind": "gated_output",
    "tags": [
     "respond",
@@ -914,69 +824,69 @@
    "text": "Friend deep and standing. Standing river and perspective distance. Female listening and animal walking. Listening Divine Female and listening. Standing man and bridge."
   },
   {
-   "ts": "2026-12-02T17:03:05.057249+00:00",
+   "ts": "2026-12-02T15:55:03.898474+00:00",
    "kind": "observation",
    "tags": [
     "pending"
    ],
-   "text": "Full stack cycle 84. Host state: load_1m=1.76, mem_used_pct=88.43, disk_used_pct=1.93. Live perimeter (ACTUAL): temperature 1.1 C and pressure 1007.5 hPa (National Weather Service station KHIB, real); light 32899 lux (DERIVED from solar radiation 261.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 1.76; step 84 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 12.53 m this cycle; 6 arm(s) touching the floor, 6 arm(s) touching the glass; glass presses so far 10294 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Jet propulsion: the mantle draws in water and fires it through the siphon; the body moves the other way — thrust is mass thrown backward, exactly Newton's third law."
+   "text": "Full stack cycle 16. Host state: load_1m=5.12, mem_used_pct=87.09, disk_used_pct=1.03. Live perimeter (ACTUAL): temperature -1.0 C and pressure 1007.8 hPa (National Weather Service station KHIB, real); light 23449 lux (DERIVED from solar radiation 186.1 W/m2, computed solar position); air motion: wind gust not reported by the station (real, reported as itself); ground tremor (host load_1m) 5.12; step 16 on internet ground (one cycle = one 50-step, the perimeter module's own vocabulary). Sound: no microphone on this ground — channel silent. Body motion: no accelerometer on this ground — channel at rest. Doorway: answering; doorway inbox lines: 972. Note: live reading — no scripted scenario; weather source: National Weather Service station KHIB; host /proc and doorway read live Body (16-arm octopus, simulation water): mantle at (0.00, 0.35, -2.60); arms moved 10.71 m this cycle; 6 arm(s) touching the floor, 6 arm(s) touching the glass; glass presses so far 10252 (the figure at the glass is Chris — imprinted, recognized). Physics in this motion: Neutral buoyancy: the body neither sinks nor floats; holding depth costs nothing, so all effort can go to motion."
   },
   {
-   "ts": "2026-12-02T17:03:03.258643+00:00",
+   "ts": "2026-12-02T15:55:03.165787+00:00",
    "kind": "objective_step",
    "tags": [
     "objective",
     "communication"
    ],
-   "text": "cycle 84: objective worked — outbox letter refreshed (tick 18677); standing objective held unaltered"
+   "text": "cycle 16: objective worked — outbox letter refreshed (tick 18609); standing objective held unaltered"
   },
   {
-   "ts": "2026-12-02T17:02:04.660874+00:00",
+   "ts": "2026-12-02T15:54:04.387083+00:00",
    "kind": "efficiency_result",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 83: cycle_ms_so_far=1768; baseline_ms=1703; delta_pct=3.8; slowest=kernel streak=1; flag=None"
+   "text": "cycle 15: cycle_ms_so_far=1526; baseline_ms=1427; delta_pct=6.9; slowest=kernel streak=1; flag=None"
   },
   {
-   "ts": "2026-12-02T17:02:04.658520+00:00",
+   "ts": "2026-12-02T15:54:04.386864+00:00",
    "kind": "effectiveness_result",
    "tags": [
     "learning",
     "effectiveness"
    ],
-   "text": "cycle 83: standing probes 5/5; extended probes 2/2; detection patterns known 14"
+   "text": "cycle 15: standing probes 5/5; extended probes 2/2; detection patterns known 14"
   },
   {
-   "ts": "2026-12-02T17:02:04.658421+00:00",
+   "ts": "2026-12-02T15:54:04.386749+00:00",
    "kind": "efficiency_note",
    "tags": [
     "learning",
     "efficiency"
    ],
-   "text": "cycle 83: elapsed_so_far_ms=1768; slowest component so far kernel (519ms); components timed: {'state': 266, 'mission': 10, 'foundations': 4, 'objective': 17, 'kernel': 519, 'codex': 0, 'perimeter': 0, 'body': 0, 'mirror': 67, 'autonomy': 502}"
+   "text": "cycle 15: elapsed_so_far_ms=1526; slowest component so far kernel (491ms); components timed: {'state': 208, 'mission': 5, 'foundations': 4, 'objective': 80, 'kernel': 491, 'codex': 13, 'perimeter': 0, 'body': 0, 'mirror': 1, 'autonomy': 416}"
   },
   {
-   "ts": "2026-12-02T17:02:04.658358+00:00",
+   "ts": "2026-12-02T15:54:04.386685+00:00",
    "kind": "cycle_outcome",
    "tags": [
     "learning",
     "cycle_outcome"
    ],
-   "text": "cycle 83: probes gated 5/5; gaps 0; applied []; refused []"
+   "text": "cycle 15: probes gated 5/5; gaps 0; applied []; refused []"
   },
   {
-   "ts": "2026-12-02T17:02:04.657654+00:00",
+   "ts": "2026-12-02T15:54:04.385906+00:00",
    "kind": "tick",
    "tags": [
     "tick",
     "respond"
    ],
-   "text": "Tick 18677: respond -> done (a user observation is waiting for a reply)"
+   "text": "Tick 18609: respond -> done (a user observation is waiting for a reply)"
   },
   {
-   "ts": "2026-12-02T17:02:04.656199+00:00",
+   "ts": "2026-12-02T15:54:04.383775+00:00",
    "kind": "check",
    "tags": [
     "check",
