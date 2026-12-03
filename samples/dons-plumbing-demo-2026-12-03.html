@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Dons Plumbing — Demo Website</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --surface: #ffffff;
+        --ink: #1a1a1a;
+        --muted: #4a4a44;
+        --line: #e3e0d5;
+        --header-bg: #161616;
+        --header-ink: #ffffff;
+        --header-sub: #d8d8d0;
+        --accent: #2470a0;
+        --accent-ink: #ffffff;
+        --banner-bg: #2470a0;
+        --banner-ink: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121212;
+          --surface: #1c1c1a;
+          --ink: #f2f0e9;
+          --muted: #b8b4a8;
+          --line: #33322e;
+          --header-bg: #0c0c0c;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+        line-height: 1.5;
+      }
+      .banner {
+        background: var(--banner-bg);
+        color: var(--banner-ink);
+        text-align: center;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+        padding: 0.625rem 1rem;
+      }
+      header {
+        background: var(--header-bg);
+        color: var(--header-ink);
+        border-bottom: 4px solid var(--accent);
+      }
+      .header-inner {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 2.25rem;
+      }
+      h1 {
+        margin: 0;
+        font-size: 2.5rem;
+        line-height: 1.1;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+      .subtitle {
+        margin: 0.5rem 0 0;
+        font-size: 1.0625rem;
+        color: var(--header-sub);
+      }
+      .call-wrap {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 1.75rem 1.25rem 0;
+      }
+      .call-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        width: 100%;
+        min-height: 3.75rem;
+        padding: 1rem 1.25rem;
+        background: var(--accent);
+        color: var(--accent-ink);
+        font-size: 1.375rem;
+        font-weight: 800;
+        text-decoration: none;
+        border-radius: 0.5rem;
+        text-align: center;
+      }
+      .call-button:focus-visible {
+        outline: 3px solid var(--ink);
+        outline-offset: 3px;
+      }
+      main {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 0 1.25rem 1rem;
+      }
+      section {
+        padding: 1.75rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+      section:last-child { border-bottom: none; }
+      h2 {
+        margin: 0 0 1rem;
+        font-size: 1.25rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+      h2::after {
+        content: "";
+        display: block;
+        width: 2.75rem;
+        height: 4px;
+        background: var(--accent);
+        margin-top: 0.5rem;
+      }
+      ul.services {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      ul.services li {
+        padding: 0.75rem 0 0.75rem 1.5rem;
+        position: relative;
+        font-size: 1.0625rem;
+        border-bottom: 1px solid var(--line);
+      }
+      ul.services li:last-child { border-bottom: none; }
+      ul.services li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 1.3rem;
+        width: 0.5rem;
+        height: 0.5rem;
+        background: var(--accent);
+      }
+      address {
+        font-style: normal;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+      }
+      address .name { font-weight: 700; }
+      address a {
+        color: var(--ink);
+        font-weight: 700;
+        text-underline-offset: 3px;
+      }
+      p.why {
+        margin: 0;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+      }
+      .footer-inner {
+        max-width: 44rem;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 2rem;
+        font-size: 0.875rem;
+        color: var(--muted);
+        text-align: center;
+      }
+      .footer-inner a {
+        color: var(--muted);
+        text-underline-offset: 3px;
+      }
+      @media (max-width: 30rem) {
+        h1 { font-size: 2rem; }
+        .call-button { font-size: 1.25rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="banner">SAMPLE — one-page website demo built by Lighthouse for Dons Plumbing. Not the company's live site.</div>
+
+    <header>
+      <div class="header-inner">
+        <h1>Dons Plumbing</h1>
+        <p class="subtitle">Plumbing Services — Fargo, North Dakota</p>
+      </div>
+    </header>
+
+    <div class="call-wrap">
+      <a class="call-button" href="tel:+17012800562">Call (701) 280-0562</a>
+    </div>
+
+    <main>
+      <section aria-labelledby="services-heading">
+        <h2 id="services-heading">Services</h2>
+        <ul class="services">
+          <li>Drain cleaning</li>
+          <li>Leak repair</li>
+          <li>Water heater service</li>
+          <li>Pipe repair &amp; replacement</li>
+          <li>Fixture installation</li>
+          <li>Emergency plumbing</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="find-heading">
+        <h2 id="find-heading">Service area</h2>
+        <address>
+          <span class="name">Dons Plumbing</span><br />
+          Serving Fargo, ND and the surrounding area<br />
+          <a href="tel:+17012800562">(701) 280-0562</a>
+        </address>
+      </section>
+
+      <section aria-labelledby="why-heading">
+        <h2 id="why-heading">Why this page exists</h2>
+        <p class="why">Right now, this company's Fargo listing carries a phone number and nothing else: no website at all, so a homeowner comparing Fargo plumbers has nothing of theirs to read and moves to the next name. This demo is the page that should be there: the right name, the right number, the right work.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">Demo prepared by Lighthouse / Wizlawz · One-page websites, flat $50 · Payment via Chime: <a href="https://app.chime.com/link/qr?u=ZX376">app.chime.com/link/qr?u=ZX376</a></div>
+    </footer>
+  </body>
+</html>
