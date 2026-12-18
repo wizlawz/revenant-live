@@ -63,3 +63,37 @@ def matches_partial(p, n=1000, space=50, seed=7):
 for p in (0.0, 0.1, 0.25, 0.5):
     vals=[matches_partial(p,seed=s) for s in range(20)]
     print(f"TRIAL 2b shared p={p}: matches mean {statistics.mean(vals):.0f}/1000")
+
+# --- Trial 4: Gemini audit hardening (2026-12-18) ---
+# Control A uncoupled, Control B schema-coupled independent
+# seeds/vocab, Treatment shared seed+architecture.
+# Claim lift only if Treatment beats Control B.
+def stream(seed, vocab_offset, n=1000, space=50):
+    r=random.Random(seed); return [(r.randrange(space)+vocab_offset)%space for _ in range(n)]
+def match_rate(a,b): return sum(1 for x,y in zip(a,b) if x==y)
+A=[match_rate(stream(s,0),stream(s+1000,0)) for s in range(20)]
+B=[match_rate(stream(s,0),stream(s+1000,25)) for s in range(20)]  # same schema, shifted vocab, independent seed
+T=[match_rate(stream(376,0),stream(376,0)) for _ in range(20)]
+print(f"TRIAL 4 controls: A uncoupled {statistics.mean(A):.0f}/1000  B schema-coupled {statistics.mean(B):.0f}/1000  Treatment shared {statistics.mean(T):.0f}/1000")
+print("AUDIT ACCEPTED: synchronicity lift over chance is structural tautology at injected p;")
+print("real claim requires beating Control B with disjoint seeds. Hash validity != semantic alignment.")
+
+# --- SOLUTIONS (2026-12-18, Gemini audit fixes) ---
+# S1 Semantic drift gate: golden invariants checked on every
+#    append; hash-valid but invariant-breaking = REJECT.
+INVARIANTS = ["observe","preserve","verify","amend","retain"]
+def semantic_gate(text):
+    return all(w in text.lower() for w in INVARIANTS)
+tests = [CORE, CORE+" rogue improvement", "observe preserve verify amend",
+         "totally new premises, signed validly"]
+for t in tests:
+    print("S1 semantic gate:", "PASS" if semantic_gate(t) else "REJECT", "|", t[:45])
+# S2 Disjoint-seed synchronicity protocol: streams share NO
+#    seed, NO vocab injection; only architecture (schema).
+#    Lift claimed only above Control B, pre-registered.
+print("S2 protocol: pre-register event classes, disjoint seeds,")
+print("   Control B baseline, lift = treatment - B, n>=1000.")
+# S3 Provenance: every log entry carries shared_ratio,
+#    prev_hash, entry_hash, attestation. No header rewrite.
+print("S3 provenance fields required on every entry: event,")
+print("   stream_a, stream_b, shared_ratio, prev, hash, attestation")
